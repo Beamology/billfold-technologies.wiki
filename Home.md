@@ -3,8 +3,9 @@ Personal Business Machinces
 
 
 # Intro
+Billfold Technologies builds high fidelity/high performance billfolds and accessories for day trading and digital asset management. 
 # Billfold UI and Schematics
-Billfold Technologies builds high fidelity/high performance billfolds and accessories for day trading and digital asset management. Each billfold is a daughterboard of the main motherboard and is compatible all of its components. Schematics are smart contract templates installed into the billfold and managed as a virtual document. 
+Each billfold is a daughterboard of the main motherboard and is compatible all of its components. Schematics are smart contract templates installed into the billfold and managed as a virtual document. 
 # Renderers and Electroplates
 Renderers are used to validate the templates. The default renderer for billfolds can create single or serial contracts that output the completed 'Electroplate'. Electroplates are the physical chipset contracts and its 7 core components.
 # Automation and Lumeints
