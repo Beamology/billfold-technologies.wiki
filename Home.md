@@ -1,7 +1,7 @@
 Welcome to the Billfold-Technologies wiki!
 
 # Intro
-# Billfold Schematics
+# Billfolds and Schematics
 # Renderers and Editors
 # Automation and Lumeints
 # Nodes and Prompts
