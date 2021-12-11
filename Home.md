@@ -12,5 +12,6 @@ Automation is the optimal workflow of the contract (CI/CD), its maintenance and 
 # Nodes and Prompts
 Nodes are package managers for installing and uninstalling billfold virtual machines and digital packages. Prompts are used to parse node directories for billfold executables. 
 # Dossiers and Accreditation
+Dossiers are large serial volumes of smart contracts and or executables to be used in a dossier house market. 
 # Operators and Tourneys
 # Networks and Supervisors
