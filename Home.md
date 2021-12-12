@@ -9,7 +9,22 @@ Billfold Technologies builds high fidelity/high performance billfolds and access
 * Schematics are smart contract templates installed into the billfold and managed as a virtual document. 
 # Renderers and Electroplates
 * Renderers are used to validate the templates. The default renderer for billfolds can create single or serial contracts that output the completed 'Electroplate'. 
-* Electroplates are the physical chipset contracts and its 7 core components. They may be encapsulated as an executable (daemons) within the Beamology Shell or deployed to an exchange.
+* Electroplates are the physical chipset contracts and its 7 core components. They may be encapsulated as an executable (daemons) within the Beamology Shell or deployed to an exchange. 
+* The Shell Mechanics 
+** Servelets used to maintain beam data routines and itineraries.
+* The Enclosure
+** Transaction bank used as a safe drop for Semicom.
+* The Liner
+** Accredited brand or label. Identifies highest rated Semicom categories.
+* The Preparation
+** Position portfolio and platform developer kit (Beamplan)
+* The Architecture
+** Layout algorithm family or sub-governing indicator class
+* The Terminator
+** Exit transaction window for regulating trade force (+=-)
+* The Skirt
+** Semicom trading platform and plan
+
 # Automation and Lumeints
 * Automation is the optimal workflow of the contract (CI/CD), its maintenance and closure of contract terms. Automation is built into the cost of the contract. 
 * Lumeints have a multirole of serving as a prompt for the lume_int function, the smallest unit of measure of a billfold and also represents the default digital currency token.
