@@ -1,9 +1,9 @@
 ## # Welcome to the Billfold-Technologies!
-Personal Business Machinces
+Personal Business Machines
 
 
 # Intro
-Billfold Technologies builds high fidelity/high performance billfolds and accessories for day trading and digital asset management. 
+Billfold Technologies builds high fidelity/high performance billfolds and accessories for day trading and digital asset management. Using NVIDIA raytracing and built using the Beamology Trade Engine, the billfolds can import and export platforms to optimize overall speed and virtualization.
 # Billfold UI and Schematics
 Each billfold is a daughterboard of the main motherboard and is compatible all of its components. Schematics are smart contract templates installed into the billfold and managed as a virtual document. 
 # Renderers and Electroplates
