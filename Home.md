@@ -19,6 +19,7 @@ Billfold Technologies builds high fidelity/high performance billfolds and access
 # Dossiers and Accreditation
 * Dossiers are large serial volumes of smart contracts and or executables to be used in a dossier house market. 
 * Accreditations are subscription services for hosting one or more dossier houses and its resources. 
-# Operators and Tourneys
+# Operators and Technicians
 * Operators are accredited investor accounts that regularly deploy resources to the motherboard trade engine. These resources may be installed using node prompts. 
+* Technicians maintain non-accredited accounts and robo-advisory activity on individual and group billfold.
 # Networks and Supervisors
