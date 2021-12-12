@@ -10,20 +10,20 @@ Billfold Technologies builds high fidelity/high performance billfolds and access
 # Renderers and Electroplates
 * Renderers are used to validate the templates. The default renderer for billfolds can create single or serial contracts that output the completed 'Electroplate'. 
 * Electroplates are the physical chipset contracts and its 7 core components. They may be encapsulated as an executable (daemons) within the Beamology Shell or deployed to an exchange. 
-* The Shell Mechanics 
-** Servelets used to maintain beam data routines and itineraries.
-* The Enclosure
-** Transaction bank used as a safe drop for Semicom.
-* The Liner
-** Accredited brand or label. Identifies highest rated Semicom categories.
-* The Preparation
-** Position portfolio and platform developer kit (Beamplan)
-* The Architecture
-** Layout algorithm family or sub-governing indicator class
-* The Terminator
-** Exit transaction window for regulating trade force (+=-)
-* The Skirt
-** Semicom trading platform and plan
+>1. The Shell Mechanics: 
+  Servelets used to maintain beam data routines and itineraries.2
+>2.  The Enclosure:
+ Transaction bank used as a safe drop for active semicom.
+>3. The Liner:
+ Accredited brand or label. Identifies highest rated Semicom categories.
+>4. The Preparation:
+ Position portfolio and platform developer kit (Beamplan)
+>5. The Architecture:
+ Layout algorithm family or sub-governing indicator class
+>6. The Terminator:
+ Exit transaction window for regulating trade force (+=-)
+>7. The Skirt:
+ Semicom trading platform and plan
 
 # Automation and Lumeints
 * Automation is the optimal workflow of the contract (CI/CD), its maintenance and closure of contract terms. Automation is built into the cost of the contract. 
