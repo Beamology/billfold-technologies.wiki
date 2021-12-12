@@ -1,5 +1,7 @@
-## # Welcome to the Billfold-Technologies!
-Personal Business Machines
+## # Welcome to the Billfold-Technologies Electronic Manual.
+_**Personal Business Machines**_
+
+***
 
 
 # Intro
