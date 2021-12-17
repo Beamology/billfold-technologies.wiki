@@ -12,6 +12,8 @@ Billfolds are produced using a make and model approach.
 They are packaged using seven component engines and are powered by a extensible virtual operating system. They allow personal and business transactions using Personal Business Machines applications and hosts personalization of the billfold's U/I. When used for day trading, they provide customization of charts, reports and day trading strategies.
 
 # Billfold UI and Schematics
+
+*Single or serial preparation deployment.
 * Trade in allowances for certain Certified Previously Maintained models.
 * Accelerate performance using extensions from the Billfold Technology Marketplace.
 * Professional exhibits and documents with ED-C2 business content themes.
