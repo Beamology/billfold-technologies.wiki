@@ -12,7 +12,7 @@ Billfolds are produced using a make and model approach.
 They are packaged using seven component engines and are powered by a extensible virtual operating system. They allow personal and business transactions using Personal Business Machines applications and hosts personalization of the billfold's U/I. When used for day trading, they provide customization of charts, reports and day trading strategies.
 
 # Billfold UI and Schematics
-# Light and Dark themes for GUI and CLI (note: The command line default is Beamology's 'Nucleus CLI').
+* Light and Dark themes for GUI and CLI (note: The command line default is Beamology's 'Nucleus CLI').
 * Each billfold is built upon a daughterboard of the main motherboard and is compatible with all of its components. 
 * Schematics are smart contract templates installed into the billfold and managed as a virtual document. 
 # Renderers and Electroplates
