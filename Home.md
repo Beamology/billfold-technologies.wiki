@@ -29,7 +29,7 @@ Billfold Technologies builds high fidelity/high performance billfolds and access
  Semicom trading platform and plan
 
 # Automation and Lumeints
-* Automation is the optimal workflow of the contract (CI/CD), its maintenance and closure of contract terms. (note: Preparation Scienes and Numbermaiden the native maintainers. Automation is built into the cost of the contract. 
+* Automation is the optimal workflow of the contract (CI/CD), its maintenance and closure of contract terms. (note: Preparation Scienes and Numbermaiden are native maintainers.) Automation is built into the cost of the contract. 
 * Lumeints have a multirole of serving as a prompt for the lume_int function, the smallest unit of measure of a billfold and also represents the default digital currency token.
 # Nodes and Prompts
 * Nodes are package managers for installing and uninstalling billfold virtual machines and digital packages (snippets, extensions, libraries, plugins, apps, trade engines and stylesheets). lume_int is a native node.
