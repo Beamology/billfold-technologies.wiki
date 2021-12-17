@@ -13,7 +13,7 @@ They are packaged using seven component engines and are powered by a extensible 
 
 # Billfold UI and Schematics
 
-* Single or serial preparation deployment.
+* Single or serial preparation deployment and cap table management.
 * Trade in allowances for certain Certified Previously Maintained models.
 * Accelerate performance using extensions from the Billfold Technology Marketplace.
 * Professional exhibits and documents with ED-C2 business content themes.
