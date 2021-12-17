@@ -1,6 +1,7 @@
 # Welcome to the Billfold-Technologies Electronic Manual.
 _**Personal Business Machines**_
 
+![Billfold Technologies Logo](https://github.com/Beamology/Billfold-Technologies/blob/main/IMG_20211216_042439.png)
 ***
 
 
