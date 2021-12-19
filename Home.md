@@ -50,4 +50,4 @@ They are packaged using seven component engines and are powered by a extensible 
 # Operators and Technicians
 * Operators are accredited investor accounts that regularly deploy resources to the motherboard trade engine. These resources may be installed using node prompts. 
 * Technicians maintain non-accredited accounts and robo-advisory activity on individual and group billfold.
-# Networks and Supervisors
+# Network Clusters and Coalescence.
