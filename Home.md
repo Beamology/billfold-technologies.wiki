@@ -30,7 +30,7 @@ They are packaged using seven component engines and are powered by a extensible 
 >3. The Liner:
  Accredited brand or label. Identifies highest rated Semicom categories.
 >4. The Preparation:
- Position portfolio and platform developer kit (Beamplan)
+ Position portfolio, cap table platform developer kit (Beamplan, Billfold Technologies)
 >5. The Architecture:
  Layout algorithm family or sub-governing indicator class
 >6. The Terminator:
