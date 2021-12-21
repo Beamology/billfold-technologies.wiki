@@ -19,7 +19,7 @@ They are packaged using seven component engines and are powered by a extensible 
 * Professional exhibits and documents with ED-C2 business content themes.
 * Light and Dark themes for GUI and CLI (note: The command line default is Beamology's 'Nucleus CLI').
 * Each billfold is built upon a daughterboard of the main motherboard portfolio and is compatible with all of its components. 
-* Schematics smart contract templates install into the billfold and managed as a virtual document. 
+* Schematics (smart contract templates) install into the billfold and managed as a virtual document. 
 # Renderers and Electroplates
 * Renderers are used to validate the templates. The default renderer for billfolds can create single or serial contracts that output the completed 'Electroplate'. 
 * Electroplates are the physical chipset contracts and its 7 core components. They may be encapsulated as an executable (daemons) within the Beamology Shell or deployed to an exchange. 
