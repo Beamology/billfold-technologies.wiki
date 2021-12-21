@@ -9,7 +9,7 @@ _**Personal Business Machines (Version: v2)**_
 Billfold Technologies builds high fidelity/high performance billfolds and accessories for day trading and digital asset management. Using NVIDIA raytracing and built-in  Beamology Trade Engine, the billfolds can import and export Billfold Technology Marketplace platforms and smart content to optimize overall speed and virtualization. 
 
 Billfolds are produced using a make and model approach, the makes (operators) benefit developer community platforms and model (themes) benefit client community platforms. Operators may sublicense contractors (dealers) to showcase and exhibit product lines and services to qualified and accredited clients. Dealers may co-brand models with custom data plans and accessories; allowing near real time streaming data for users.
-The billfolds are packaged using seven core billfold processing unit, two (2) data rendering engines and are powered by a extensible virtual operating system. They allow personal and business transactions using Personal Business Machines applications and hosts personalization of the billfold's U/I. When used for day trading, they provide customization of charts, reports and day trading strategies.
+The billfolds are packaged using a seven core billfold processing unit, two (2) render GPU engines, automated CD/CI, node registry and default UI and are powered by an extensible virtual operating system. They allow personal and business transactions using Personal Business Machines applications and hosts personalization of the billfold's U/I. When used for day trading, they provide customization of charts, reports and day trading strategies.
 
 # Billfold UI and Schematics
 
