@@ -51,5 +51,5 @@ The billfolds are packaged using a seven core billfold processing unit, two (2) 
 * Operators are accredited investor accounts that regularly deploy resources to the motherboard trade engine. These resources may be installed using node prompts. 
 * Technicians maintain non-accredited accounts and robo-advisory activity on individual and group billfold.
 # Network Clusters and Coalescence.
-* Networks Clusters create the circuit for electroplate automation. They license operators, exchanges and host registries for Billfold Technologies.
+* Networks Clusters create the circuit for electroplate automation. They license operators, liquidity providers, exchanges and host registries for Billfold Technologies.
 * Coalescence is the lume_int virtual server. Daemons are stored and maintained in Coalescence.
