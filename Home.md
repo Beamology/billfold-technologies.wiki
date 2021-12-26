@@ -15,7 +15,7 @@ The billfolds are packaged using a seven core billfold processing unit, two (2) 
 
 * Single or serial preparation deployment and cap table management.
 * Trade in allowances for certain Certified Previously Maintained models.
-* Accelerate performance using extensions from the Billfold Technology Marketplace.
+* Accelerate performance using content and subscription plans from the Billfold Technology Marketplace.
 * Professional exhibits and documents with ED-C2 business content themes.
 * Light and Dark themes for GUI and CLI (note: The command line default is Beamology's 'Nucleus CLI').
 * Each billfold is built upon a daughterboard of the main motherboard portfolio and is compatible with all of its components. 
