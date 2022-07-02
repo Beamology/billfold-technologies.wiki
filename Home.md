@@ -24,7 +24,7 @@ The billfolds are packaged using a seven core billfold processing unit, two (2) 
 * Renderers are used to validate the templates. The default renderer for billfolds can create single or serial contracts that output the completed 'Electroplate'. 
 * Electroplates are the physical chipset contracts and its 7 core components. They may be encapsulated as an executable (daemons) within the Beamology Shell or deployed to an exchange. 
 >1. The Shell Mechanics: 
-  Servelets used to maintain beamplan data subroutines (daemons) and itineraries (diadems).
+  Servelets used to maintain beamplan data subroutines (daemons) and itineraries (vectors).
 >2.  The Enclosure:
  Transaction bank used as a safe drop for active semicom.
 >3. The Liner:
